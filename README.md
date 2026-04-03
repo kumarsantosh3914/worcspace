@@ -1,4 +1,4 @@
-# Worcspace — GitHub Connector Frontend
+# Worcspace
 
 A modern, production-grade dashboard UI for the **Worcspace** platform — an AI orchestration workspace that manages agents, knowledge bases, models, and integrations. Built with React, TypeScript, and Tailwind CSS using the shadcn/ui component library.
 
