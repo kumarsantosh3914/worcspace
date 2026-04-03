@@ -9,6 +9,16 @@ A modern, production-grade dashboard UI for the **Worcspace** platform — an AI
 
 ---
 
+## 📸 Screenshots
+
+### Knowledge Base — Grid View
+![Knowledge Base Grid View](public/image.png)
+
+### Create New Knowledge Base — Drawer
+![Create Knowledge Base Drawer](public/image1.png)
+
+---
+
 ## ✨ Features
 
 - **Dashboard Layout** — Persistent sidebar navigation with a top bar featuring workspace selector, global search (⌘K), and user profile
