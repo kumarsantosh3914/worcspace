@@ -87,8 +87,8 @@ src/
 
 ```bash
 # Clone the repository
-git clone <repository-url>
-cd github-connector-frontend
+git clone https://github.com/kumarsantosh3914/worcspace.git
+cd worcspace
 
 # Install dependencies
 npm install
